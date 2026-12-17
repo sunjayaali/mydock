@@ -1,5 +1,7 @@
 # Development environment based on Docker
 
+[![CI](https://github.com/sunjayaali/mydock/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sunjayaali/mydock/actions/workflows/ci.yml)
+
 ## Getting Started
 
 ### Prerequisites
