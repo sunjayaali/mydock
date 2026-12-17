@@ -1,0 +1,2 @@
+ARG GITLAB_RUNNER_VERSION=alpine
+FROM gitlab/gitlab-runner:${GITLAB_RUNNER_VERSION}

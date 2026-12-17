@@ -24,3 +24,9 @@ include:
   - path: hermes/compose.yaml
     project_directory: .
     env_file: hermes/defaults.env
+  - path: gitlab-ce/compose.yaml
+    project_directory: .
+    env_file: gitlab-ce/defaults.env
+  - path: gitlab-runner/compose.yaml
+    project_directory: .
+    env_file: gitlab-runner/defaults.env
